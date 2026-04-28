@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso de Javascript</title>
+</head>
+<body>
+    <button onclick="acceso()">Pregunta edad</button>
+    <button onclick="suma()">Suma</button>
+    <button onclick="login()">Login</button>
+    <button onclick="calculaDoble()">Doble</button>
+    <button onclick="diceAlineacion()">Alineacón</button>
+    <button onclick="Sumahasta()">Suma n primeros números</button>
+    <script>
+    // Acceso a la página
+        function acceso() {
+            let edad = prompt("Dime la edad");
+            if (edad <= 18) {
+                alert("No puedes entrar");
+            } else {
+                alert("Bienvenid@ a mi página");
+            }
+        }
+// Suma 
+function suma() {
+    let x = prompt("Dime la x");
+    let y = prompt("Dime la y");
+    let suma = Number(x) + Number(y);
+   prompt  ("La suma es " + suma);
+}
+// Login
+function login() {
+    let usuario = prompt ("Introduzca el usuario");
+    let contraseña = prompt ("Introduzca la contraseña");
+    if (usuario == "admin" && contraseña == "1234") {
+        alert("Puede acceder a la página");
+    } else {
+        alert("Acceso denegado. Credendiales no válidas.");
+    }
+}
+// Doble
+  function doble(n){
+    return 2*n;
+  }
+    function calculaDoble() {
+        let num = prompt("Dime un número");
+        alert("El doble de " + num + " es " + doble(num));
+    }
+// Alineación
+function diceAlineacion() {
+    let alineacion = ['Benzema','Bale', 'Marcelo','Sergio Ramos']
+    let posicion = prompt ("Dime una posición");
+    alert("En la posición " + posicion + " juega " + alineacion[posicion]);
+}
+//Bucle for
+function Sumahasta() {
+    let num = prompt("Hasta qué número quieres sumar");
+    let suma = 0;
+    for (let i = 1; i <= num; i++) {
+        suma = suma + i;
+    }
+    alert("La suma de los  " + num + " primeros números es " + suma);
+}
+    </script>
+</body>
+</html>
